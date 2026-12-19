@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging & build artifacts
+build/
+dist/
+*.egg-info/
+
+# Tool caches & coverage
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# OS metadata
+.DS_Store
+Thumbs.db
